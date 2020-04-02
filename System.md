@@ -8,7 +8,7 @@
 今回はローカルPCに[Anaconda](https://www.anaconda.com/)というディストリビューションを使用することで簡単にPyhonの実行環境が作成できました。  
 AnacondaはWindows、macOS、Linuxのインストーラが準備されており、Anacondaに関する機能をGUIで管理できます。  
   
-![Anaconda Navigator](https://github.com/EjimaKazunori/phython/blob/master/Anaconda%20Navigator.png)
+![Anaconda Navigator](https://github.com/EjimaKazunori/phython/blob/master/Anaconda_Navigator.png)
 Anaconda Navigatorの画面   
 
 このAnaconda Navigatorから  
@@ -33,4 +33,14 @@ Visual Studio Onlineを調査中、[Django Tutorial in Visual Studio Code](https
 ## ２. 実装
 このDjangoチュートリアルで完成するコードプロジェクトは、GitHub:[python-sample-vscode-django-tutorial](https://github.com/Microsoft/python-sample-vscode-django-tutorial)にあります。
 
-チュートリアルは英語ですが、わかりやすく記述されているので記載されている通りに進めることができました。
+チュートリアルは英語ですが、わかりやすく記述されているので記載されている通りに進めることができました。  
+
+サーバーを実行し、アプリケーションをブラウザで開くとログインページが表示されます。
+![ログイン](https://github.com/EjimaKazunori/phython/blob/master/login.png)
+
+ユーザーとパスワードを入力し、ログインすると管理ページが表示されます。
+![管理](https://github.com/EjimaKazunori/phython/blob/master/admin.png)
+
+## ３. デプロイ
+GitHubと同じような日本語対応した[Heroku](https://jp.heroku.com/home)へデプロイする予定でした。  
+環境などは揃っているので今後対応する予定です。  
